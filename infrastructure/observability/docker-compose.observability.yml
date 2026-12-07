@@ -1,0 +1,89 @@
+services:
+
+  kafka-exporter:
+    image: danielqsj/kafka-exporter:v1.10.0
+    container_name: ims-kafka-exporter
+
+    command:
+      - "--kafka.server=${IMS_KAFKA_BOOTSTRAP}"
+      - "--topic.filter=^ims\\..*$"
+      - "--group.filter=^ims-.*$"
+      - "--refresh.metadata=15s"
+
+    ports:
+      - "9308:9308"
+
+    restart: unless-stopped
+
+    networks:
+      - observability
+      - kafka-network
+
+
+  prometheus:
+    image: prom/prometheus:v3.16.0
+    container_name: ims-prometheus
+
+    ports:
+      - "9090:9090"
+
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.path=/prometheus"
+      - "--web.enable-lifecycle"
+
+    restart: unless-stopped
+
+    depends_on:
+      - kafka-exporter
+
+    networks:
+      - observability
+
+
+  grafana:
+    image: grafana/grafana:13.3.1
+    container_name: ims-grafana
+
+    ports:
+      - "3000:3000"
+
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD}
+
+    volumes:
+      - grafana-data:/var/lib/grafana
+
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+
+    restart: unless-stopped
+
+    depends_on:
+      - prometheus
+
+    networks:
+      - observability
+
+
+volumes:
+
+  prometheus-data:
+
+  grafana-data:
+
+
+networks:
+
+  observability:
+    name: ims-observability
+
+  kafka-network:
+    external: true
+    name: ${IMS_KAFKA_NETWORK}
