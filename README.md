@@ -126,39 +126,67 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
 |
 |   
 ├── information-catalog/
-|      ├── README.md
-|      └── milling-information-catalog.yaml
+|     ├── README.md
+|     └── milling-information-catalog.yaml
 |
 |
 ├── database/
-|      ├── migrations/
-│      |       └── 001_industrial_identity.sql
-|      |
-|      ├── processes.yaml
-|      ├── assets.yaml
-|      ├── sources.yaml
-|      ├── variables.yaml
-|      └── variables_sources.yaml
+|     ├── migrations/
+│     |     ├── 001_industrial_identity.sql
+|     |     ├── 002_telemetry_persistence.sql
+|     |     ├── 003_context_persistence.sql
+|     |     ├── 004_contextualized_telemetry_read_model.sql
+|     |     ├── 005_analytics_kpi.sql
+|     |     ├── 006_kpi_result_read_model.sql
+|     |     ├── 007_analytics_consumer_access.sql
+|     |     └── 008_analytics_quality.sql
+|     |
+|     ├── seeds/
+|     |     ├── processes.yaml
+|     |     ├── assets.yaml
+|     |     ├── sources.yaml
+|     |     ├── variables.yaml
+|     |     └── variables_sources.yaml
+|     |
+|     └── bootstrap.py
 |
 |
 ├── contracts/
-│      ├── telemetry/
-│      |     ├── README.md
-│      |     └── telemetry-observation-v1.avsc
-│      |    
-|      └── context/
-|            └── operational-context-transition-v1.avsc
+│     ├── telemetry/
+│     |     ├── README.md
+│     |     └── telemetry-observation-v1.avsc
+│     |    
+|     └── context/
+|           └── operational-context-transition-v1.avsc
 |
 |
 ├── infrastructure/
-|       └── apicurio/
-|             ├── bootstrap.py
-|             ├── bootstrap-config.json
-|             └── bootstrap-context-config.json
+|      ├── apicurio/
+|      |     ├── bootstrap.py
+|      |     ├── bootstrap-config.json
+|      |     └── bootstrap-context-config.json
+|      |
+|      ├── kafka/
+|      |     └── docker-compose.kafka.yml
+|      |
+|      └── observability/
+|            ├── grafana
+|            |     ├── dashboards/
+|            |     |     ├── dashboards.yml
+|            |     |     └── ims-kafka-streaming.json            
+|            |     |
+|            |     └── datasources/
+|            |           └── prometheus.yml
+|            |
+|            ├── prometheus/
+|            |     └── prometheus.yml
+|            |
+|            ├── .env
+|            └── docker-compose.observability.yml
 |
-|
+| 
 ├── industrial-data-generator/
-|    ├── src/
+|    ├── src/   
 |    |    ├── process/
 |    |    |     ├── __init__.py
 |    |    |     ├── engine.py
@@ -194,7 +222,8 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
 |    |
 |    |
 |    ├── scripts/
-│    |     └── modbus_black_box_client.py
+│    |     ├── modbus_black_box_client.py
+|    |     └── set_scenario.ps1
 |    |
 |    |
 |    ├── config/
@@ -204,8 +233,7 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
 |    |
 |    |
 |    ├── pyproject.toml
-|    |
-|    └──Dockerfile
+|    └── Dockerfile
 |
 │
 └── services/
@@ -229,14 +257,6 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
      |     |            ├── postgres_identity.py
      |     │            └── main.py
      |     │
-     |     ├── tests/
-     |     │     ├── conftest.py
-     |     |     ├── test_decoder.py
-     |     |     ├── test_mapping.py
-     |     |     ├── test_modbus_recovery_integration.py
-     |     |     ├── test_registry_integration.py
-     |     |     └── test_read_windows.py
-     |     |
      |     ├── pyproject.toml
      |     |
      |     └── README.md
