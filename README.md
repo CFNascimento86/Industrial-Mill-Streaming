@@ -151,10 +151,10 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
 |
 |
 ├── infrastructure/
-|         └── apicurio/
-|         ├── bootstrap.py
-|         ├── bootstrap-config.json
-|         └── bootstrap-context-config.json
+|       └── apicurio/
+|             ├── bootstrap.py
+|             ├── bootstrap-config.json
+|             └── bootstrap-context-config.json
 |
 |
 ├── industrial-data-generator/
@@ -188,12 +188,13 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
 |    │    |      ├── encoder.py
 |    |    |      ├── factory.py
 |    |    |      ├── runtime.py
-|    │    |      └── server.py
-|    |    |
-|    |    ├── scripts/
-│    |    |      └── modbus_black_box_client.py
+|    │    |      └── server.py    
 |    |    |
 |    |    └── main.py
+|    |
+|    |
+|    ├── scripts/
+│    |     └── modbus_black_box_client.py
 |    |
 |    |
 |    ├── config/
@@ -201,18 +202,6 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
 |    │     ├── reference_modbus_model.yaml
 |    │     └── scenarios.yaml
 |    |
-|    │
-|    ├── tests/
-|    |     ├── conftest.py
-|    |     ├── test_causal_correlation.py
-|    |     ├── test_determinism.py
-|    |     ├── test_order_invariance.py
-|    |     ├── test_scenario_transition.py
-|    |     ├── test_modbus_encoder.py
-|    |     ├── test_modbus_runtime.py
-|    |     ├── test_telemetry_transformer.py
-|    |     ├── test_telemetry_avro.py
-|    |     └── README.md
 |    |
 |    ├── pyproject.toml
 |    |
@@ -249,6 +238,7 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
      |     |     └── test_read_windows.py
      |     |
      |     ├── pyproject.toml
+     |     |
      |     └── README.md
      |
      |
@@ -265,10 +255,6 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
      |      │     ├── telemetry_decoder.py
      |      │     ├── kafka_consumer.py
      |      │     └── main.py
-     |      |
-     |      ├── tests/
-     |      │     ├── test_kafka_consumer.py
-     |      │     └── test_processing_consumer_integration.py
      |      |
      |      └── pyproject.toml
      |
