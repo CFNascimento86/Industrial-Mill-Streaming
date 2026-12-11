@@ -242,24 +242,26 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
      |     │     └── modbus_mapping.yaml
      |     │
      |     ├── src/
-     |     │     └── acquisition_service/
-     |     │            ├── __init__.py
-     |     │            ├── model.py
-     |     │            ├── decoder.py
-     |     │            ├── mapping.py
-     |     │            ├── client.py
-     |     |            ├── runtime.py
-     |     |            ├── avro_codec.py
-     |     |            ├── transformer.py
-     |     |            ├── identity.py
-     |     |            ├── contract.py
-     |     |            ├── registry_client.py
-     |     |            ├── postgres_identity.py
-     |     │            └── main.py
+     |     │     ├── __init__.py
+     |     |     ├── apicurio_wire.py
+     |     |     ├── avro_codec.py
+     |     │     ├── client.py
+     |     |     ├── contract.py
+     |     |     ├── cycle_processor.py
+     |     │     ├── decoder.py
+     |     |     ├── identity.py
+     |     |     ├── kafka_producer.py
+     |     │     ├── model.py
+     |     │     ├── mapping.py
+     |     |     ├── model.py
+     |     |     ├── postgres_identity.py
+     |     |     ├── registry_client.py
+     |     |     ├── runtime.py
+     |     |     ├── telemetry_publisher.py
+     |     |     ├── transformer.py
+     |     │     └── main.py
      |     │
-     |     ├── pyproject.toml
-     |     |
-     |     └── README.md
+     |     └── pyproject.toml
      |
      |
      ├── processing-service/
@@ -285,9 +287,6 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
             │          ├── __init__.py
             │          ├── contract.py
             │          └── telemetry_repository.py
-            |
-            ├── tests/
-            │    └── test_telemetry_repository_integration.py
             |
             └── pyproject.toml
 
