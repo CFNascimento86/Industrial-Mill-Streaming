@@ -102,7 +102,8 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
 |    │     ├── ARCH-03 — Integration Architecture.md
 |    │     ├── ARCH-04 — Infrastructure Architecture.md
 |    │     ├── ARCH-05 — Security Architecture.md
-|    │     └── ARCH-06 — Analytics Architecture.md
+|    │     ├──  ARCH-06 — Analytics Architecture.md
+|    |     └──  ARCH-07 — As-Built Architecture.md
 |    │
 │    ├── adr/
 |    |     ├── ADR-00 - Architecture-Decision.md
