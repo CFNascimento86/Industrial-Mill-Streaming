@@ -2,9 +2,9 @@
 
 > **Industrial Data Engineering for Smart Manufacturing**
 
-O **Industrial Mill Streaming (IMS)** é um projeto de referência em Engenharia de Dados Industrial que demonstra como construir uma arquitetura de dados industriais moderna utilizando tecnologias abertas, reduzindo a dependência de plataformas proprietárias e oferecendo uma alternativa flexível, escalável e economicamente sustentável para projetos de integração OT/IT.
+O **Industrial Mill Streaming (IMS)** é um projeto de referência em Engenharia de Dados Industrial que demonstra como dados de processo podem evoluir desde sua aquisição em ambiente industrial até informação contextualizada, persistida, analítica e observável. Partimos do conceito em como construir uma arquitetura de dados industriais moderna utilizando tecnologias abertas, reduzindo a dependência de plataformas proprietárias e oferecendo uma alternativa flexível, escalável e economicamente sustentável para projetos de integração OT/IT.
 
-Utilizando como domínio de referência a **Área de Extração** de uma usina sucroenergética, o projeto apresenta uma implementação completa do fluxo de dados industriais desde a aquisição em campo até sua disponibilização para aplicações analíticas.
+Utilizando como domínio de referência a Moenda de uma usina sucroenergética, o projeto combina modelagem industrial, arquitetura orientada a eventos, contratos de informação, processamento contextual, persistência, analytics e observabilidade.
 
 O objetivo não é apenas demonstrar tecnologias, mas apresentar uma abordagem estruturada para modelar processos industriais, organizar eventos de negócio e construir soluções escaláveis para a Indústria 4.0.
 
