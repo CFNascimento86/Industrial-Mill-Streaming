@@ -8,7 +8,7 @@ Utilizando como domínio de referência a Moenda de uma usina sucroenergética, 
 
 O objetivo não é apenas demonstrar tecnologias, mas apresentar uma abordagem estruturada para modelar processos industriais, organizar eventos de negócio e construir soluções escaláveis para a Indústria 4.0.
 
-![Arquitetura geral](https://github.com/CFNascimento86/Industrial-Mill-Streaming/blob/main/images/digital%20twin.jpg)
+![Arquitetura geral](https://github.com/CFNascimento86/Industrial-Mill-Streaming/blob/main/images/Moenda_conectada.png)
 ---
 
 ## Sobre o Projeto
@@ -48,13 +48,35 @@ Cada etapa representa uma responsabilidade arquitetural específica e permanece 
 
 Essa abordagem permite que a solução evolua ao longo do tempo sem comprometer seus princípios de engenharia.
 
-Os componentes, tecnologias e decisões arquiteturais que materializam esse fluxo encontram-se documentados na seção **Architecture** do projeto.
+Os componentes, tecnologias e decisões arquiteturais que materializam esse fluxo encontram-se documentados na seção **Architecture**.
 
 ## Diferenciais
 
 O Industrial Mill Streaming foi concebido para demonstrar que projetos de Engenharia de Dados Industrial podem ser desenvolvidos com foco no domínio do processo, utilizando arquiteturas modernas e tecnologias abertas.
 
-Seus principais diferenciais incluem:
+Antes da implementação tecnológica, o projeto define:
+
+- processos;
+
+- ativos;
+
+- instrumentação;
+
+- identidade industrial;
+
+- telemetria;
+
+- eventos;
+
+- contexto operacional;
+
+- temporalidade;
+
+- indicadores;
+
+- contratos de informação.
+  
+*Seus principais diferenciais incluem:*
 
 ### Modelagem orientada ao domínio industrial
 
@@ -78,7 +100,7 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
 
 ---
 
-**Explore a documentação para conhecer a modelagem do domínio, a arquitetura da solução e as decisões de engenharia que sustentam o projeto.**
+**Explore a documentação para conhecer a modelagem do domínio, a arquitetura e as decisões de engenharia que sustentam o projeto.**
 ````
 ├── README.md     
 │
@@ -102,8 +124,8 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
 |    │     ├── ARCH-03 — Integration Architecture.md
 |    │     ├── ARCH-04 — Infrastructure Architecture.md
 |    │     ├── ARCH-05 — Security Architecture.md
-|    │     ├──  ARCH-06 — Analytics Architecture.md
-|    |     └──  ARCH-07 — As-Built Architecture.md
+|    │     ├── ARCH-06 — Analytics Architecture.md
+|    |     └── ARCH-07 — As-Built Architecture.md
 |    │
 │    ├── adr/
 |    |     ├── ADR-00 - Architecture-Decision.md
@@ -212,25 +234,25 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
 |    |    |     └── factory.py
 |    │    |
 |    |    ├── modbus/
-|    │    |      ├── __init__.py
-|    │    |      ├── model.py
-|    │    |      ├── encoder.py
-|    |    |      ├── factory.py
-|    |    |      ├── runtime.py
-|    │    |      └── server.py    
+|    │    |     ├── __init__.py
+|    │    |     ├── model.py
+|    │    |     ├── encoder.py
+|    |    |     ├── factory.py
+|    |    |     ├── runtime.py
+|    │    |     └── server.py    
 |    |    |
 |    |    └── main.py
 |    |
 |    |
 |    ├── scripts/
-│    |     ├── modbus_black_box_client.py
-|    |     └── set_scenario.ps1
+│    |    ├── modbus_black_box_client.py
+|    |    └── set_scenario.ps1
 |    |
 |    |
 |    ├── config/
-|    │     ├── process.yaml
-|    │     ├── reference_modbus_model.yaml
-|    │     └── scenarios.yaml
+|    │    ├── process.yaml
+|    │    ├── reference_modbus_model.yaml
+|    │    └── scenarios.yaml
 |    |
 |    |
 |    ├── pyproject.toml
