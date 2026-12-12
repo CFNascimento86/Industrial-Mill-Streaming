@@ -265,30 +265,54 @@ O IMS não busca apenas demonstrar tecnologias. Seu propósito é demonstrar com
      |
      |
      ├── processing-service/
-     |      ├── config/
-     |      |     └── context_inference.yaml
-     |      |
-     |      ├── src/
-     |      │     ├── __init__.py
-     |      │     ├── contract.py
-     |      │     ├── apicurio_wire.py
-     |      │     ├── registry_client.py
-     |      │     ├── avro_codec.py
-     |      │     ├── telemetry_decoder.py
-     |      │     ├── kafka_consumer.py
-     |      │     └── main.py
-     |      |
-     |      └── pyproject.toml
+     |     ├── config/
+     |     |     └── context_inference.yaml
+     |     |
+     |     ├── src/
+     |     │     ├── __init__.py
+     |     |     ├── apicurio_wire.py
+     |     |     ├── avro_codec.py
+     |     |     ├── context_avro_codec.py
+     |     |     ├── context_kafka_producer.py
+     |     |     ├── context_kafka.py
+     |     |     ├── context_processor.py
+     |     |     ├── context_publisher.py
+     |     |     ├── context_state_recovery.py
+     |     |     ├── context.py
+     |     │     ├── contract.py
+     |     │     ├── kafka_consumer.py
+     |     │     ├── load_condicion.py
+     |     │     ├── process_identity.py
+     |     │     ├── registry_client.py
+     |     │     ├── telemetry_decoder.py
+     |     │     └── main.py
+     |     |
+     |     └── pyproject.toml
+     |
+     |
+     ├── analitics-service/
+     |     ├── src/
+     |     │     ├── __init__.py
+     |     |     ├── materializer.py
+     |     │     └── main.py
+     |     |
+     |     └── pyproject.toml
      |
      |
      └── persistence-service/
-            ├── src/
-            │    └── persistence_service/
-            │          ├── __init__.py
-            │          ├── contract.py
-            │          └── telemetry_repository.py
-            |
-            └── pyproject.toml
-
-
+           ├── src/
+           │     ├── __init__.py
+           |     ├── apicurio_wire.py
+           |     ├── avro_codec.py
+           |     ├── context_avro_codec.py
+           |     ├── context_kafka_consumer.py
+           |     ├── context_main.py
+           |     ├── context_repository.py
+           │     ├── contract.py
+           |     ├── kafka_consumer.py
+           |     ├── registry_client.py
+           |     ├── telemetry_decoder.py
+           │     └── telemetry_repository.py
+           |
+           └── pyproject.toml
 ````
