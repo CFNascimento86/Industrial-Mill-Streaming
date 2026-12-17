@@ -207,7 +207,7 @@ def test_runtime_rejects_negative_address(
             count=1,
         )
 
-  def test_factory_rejects_register_overlap(
+def test_factory_rejects_register_overlap(
     reference_modbus_config,
 ):
     config = {
