@@ -104,7 +104,7 @@ class ProcessEngine:
                 logical_name
             )
 
-           next_values[logical_name] = (
+            next_values[logical_name] = (
                 definition.model.next_value(
                     current_value=current_value,
                     baseline=definition.baseline,
@@ -118,7 +118,7 @@ class ProcessEngine:
             timezone.utc
         )
         
-       self._commit(
+        self._commit(
             next_values,
             timestamp=timestamp,
         )
