@@ -93,7 +93,7 @@ class BoundedVariationModel(SignalModel):
         if baseline <= 0:
             raise ValueError("baseline must be greater than zero.")
 
-         if modifier < 0:
+        if modifier < 0:
             raise ValueError("modifier cannot be negative.")
 
         target = baseline * modifier
