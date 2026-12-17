@@ -172,7 +172,7 @@ class SlowThermalModel(SignalModel):
             baseline * variation
         )
 
-         alpha = 1.0 - exp(
+        alpha = 1.0 - exp(
             -dt / self._config.time_constant_seconds
         )
 
