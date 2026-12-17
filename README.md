@@ -10,7 +10,8 @@ O objetivo não é apenas demonstrar tecnologias, mas apresentar uma abordagem e
 
 ![Arquitetura geral](https://github.com/CFNascimento86/Industrial-Mill-Streaming/blob/main/images/Moenda_conectada.png)
 
-> **Demonstração:** um caminho curto para comprovar que o núcleo do IMS roda — infraestrutura de streaming e testes do gerador de dados — está em [`quickstart/`](quickstart/README.md).
+---
+> **Demonstração:** um caminho curto para comprovar que o núcleo do IMS roda a infraestrutura de streaming e testes do gerador de dados. Está em [`quickstart/`](quickstart/README.md).
 ---
 
 ## Sobre o Projeto
