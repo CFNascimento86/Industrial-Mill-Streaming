@@ -182,7 +182,7 @@ class ScenarioEngine:
             for signal in all_signals
         }
 
-         if duration == 0:
+        if duration == 0:
             self._effective_modifiers = targets
             self._transition = None
             return
@@ -256,11 +256,12 @@ class ScenarioEngine:
 
         targets: dict[str, float] = {}
 
-         for logical_name, effect in scenario.effects.items():
+        for logical_name, effect in scenario.effects.items():
             symbolic_level = (
                 effect.level
                 if effect.level is not None
                 else effect.target
+            )
 
             if symbolic_level not in self._modifiers:
                 raise KeyError(
