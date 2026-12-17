@@ -59,7 +59,7 @@ def load_process_model(
             "signals",
         },
         source="process model", 
-        
+    )
     
     if not isinstance(
         data["simulation"],
